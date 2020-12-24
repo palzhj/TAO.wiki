@@ -21,11 +21,13 @@ Acceptance test procedure:
 1. PCB production and main components SMT
 * After receive the PCB assembled with the main components, We perform the visual inspection for the soldering point.
 * Use multimeter to check the power network internal resistance, in case there's a short circuit.
+
 | Board ID | 1V8A(C14) | 3V3A(C16) | 1V8D(C18) | 3V3D(C20) |
 |          |           |           |           |           |
 
 
 * Power on, Use multimeter to check the voltage of each power network.
+
 | Board ID | 1V8A(C14) | 3V3A(C16) | 1V8D(C18) | 3V3D(C20) | REF1V2(C60) | REF1V8(C58) |
 |          |           |           |           |           |             |             |
 
