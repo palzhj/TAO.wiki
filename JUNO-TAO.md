@@ -31,7 +31,7 @@ Acceptance test procedure:
 <tr align="center" valign="center"> 
 <th>Board ID</th> <th>1V8A(C14)</th> <th>3V3A(C16)</th> <th>1V8D(C18)</th> <th>3V3D(C20)</th>
 </tr>
-<tr> <td>2011210001</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
+<tr> <td>2011210001</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
 <tr> <td>2011210002</td> <td> >1M Ohm </td> <td> >0.6M Ohm </td> <td> >3.25K Ohm </td> <td> >5.17K Ohm </td> </tr>
 <tr> <td>2012150001</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
 <tr> <td>2012150002</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
@@ -49,8 +49,16 @@ Acceptance test procedure:
 <tr align="center" valign="center">
 <th>Board ID</th> <th>1V8A(C14)</th> <th>3V3A(C16)</th> <th>1V8D(C18)</th> <th>3V3D(C20)</th> <th>REF1V2(C60)</th> <th>REF1V8(C85)</th>
 </tr>
-<tr> <td>01</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
-<tr> <td>02</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
+<tr> <td>2011210001</td> <td>1.80V</td> <td>3.31V</td> <td>1.81V</td> <td>3.31V</td> <td>1.20V</td> <td>1.80V</td> </tr>
+<tr> <td>2011210002</td> <td>1.79V</td> <td>3.31V</td> <td>1.81V</td> <td>3.31V</td> <td>1.20V</td> <td>1.80V</td> </tr>
+<tr> <td>2012150001</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
+<tr> <td>2012150002</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
+<tr> <td>2012150003</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
+<tr> <td>2012150004</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
+<tr> <td>2012150005</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
+<tr> <td>2012150006</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
+<tr> <td>2012150007</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
+<tr> <td>2012150008</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
 </table>
 
 2. Wire-bonding of KLauS bare die 
