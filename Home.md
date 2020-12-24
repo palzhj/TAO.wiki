@@ -15,13 +15,6 @@ JUMPER
 ### HDMI_FMC 
 PMBUS
 
-##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-...snip...    
-<a name="headers"/>
-## Headers
-
 ### TAO_WIRE_BONDING_TEST
 
 Acceptance test procedure:
