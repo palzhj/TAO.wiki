@@ -24,20 +24,6 @@ Acceptance test procedure:
 | Board ID | 1V8A(C14) | 3V3A(C16) | 1V8D(C18) | 3V3D(C20) |
 |          |           |           |           |           |
 
-:toc: macro
-:toc-title:
-:toclevels: 99
-# Title
-
-toc::[]
-
-## A
-
-### A2
-
-## B
-
-### B2
 
 * Power on, Use multimeter to check the voltage of each power network.
 | Board ID | 1V8A(C14) | 3V3A(C16) | 1V8D(C18) | 3V3D(C20) | REF1V2(C60) | REF1V8(C58) |
