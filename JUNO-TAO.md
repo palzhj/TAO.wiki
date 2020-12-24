@@ -15,10 +15,34 @@ The hardware includes:
 ## Hardware acceptance test
 
 ### KC705
-JUMPER
+Close J4 with wire jumper
 
 ### HDMI_FMC 
-PMBUS
+
+Acceptance test procedure:
+1. PCB production and main components SMT
+* After receive the PCB assembled with the main components, We perform the visual inspection for the soldering point.
+* Use multimeter to check the power network internal resistance, in case there's a short circuit.
+
+<table border="solid" cellspacing="0" cellpadding="10" frame="solid" rules="solid">
+<tr align="center" valign="center"> 
+<th>Board ID</th> <th>VADJ(C11)</th> <th>3V3(C10)</th> <th>12V0(C19)</th>
+</tr>
+<tr> <td>01</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
+<tr> <td>02</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
+</table>
+
+* Connect to KC705 FMC HPC, power on, use multimeter to check the voltage of each power network.
+
+<table border="solid" cellspacing="0" cellpadding="10" frame="solid" rules="solid">
+<tr align="center" valign="center"> 
+<th>Board ID</th> <th>VADJ(C11)</th> <th>3V3(C10)</th> <th>12V0(C19)</th> <th>5V0_A(C43)</th> <th>5V0_B(C39)</th>
+</tr>
+<tr> <td>01</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
+<tr> <td>02</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
+</table>
+
+* Use TI [USB-TO-GPIO](https://www.ti.com/tool/USB-TO-GPIO) connect J1, power on KC705, run TI [FUSION_DIGITAL_POWER_DESIGNER](https://www.ti.com/tool/FUSION_DIGITAL_POWER_DESIGNER) to download the config file.
 
 ### TAO_WIRE_BONDING_TEST
 
@@ -43,7 +67,7 @@ Acceptance test procedure:
 <tr> <td>2012150008</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
 </table>
 
-* Power on, Use multimeter to check the voltage of each power network.
+* Connect to HDMI_FMC via HDMI cable(J11), Power on, use multimeter to check the voltage of each power network.
 
 <table border="solid" cellspacing="0" cellpadding="10" frame="solid" rules="solid" >
 <tr align="center" valign="center">
