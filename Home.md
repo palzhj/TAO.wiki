@@ -3,7 +3,8 @@ This is a DAQ project for SiPM readout testing in JUNO TAO.
 # Hardware
 
 The hardware includes:
-* Xilinx Evaluation Kit [KC705](https://www.xilinx.com/products/boards-and-kits/ek-k7-kc705-g.html) for control and readout through the FMC HPC/LPC. The hardware based network processors ([SiTCP](https://github.com/BeeBeansTechnologies/sitcpy)) are employed for data transmission via GbE. ![KC705](https://www.xilinx.com/content/dam/xilinx/imgs/kits/whats-inside/XC7K325T-2FFG900C.jpg)
+* Xilinx Evaluation Kit [KC705](https://www.xilinx.com/products/boards-and-kits/ek-k7-kc705-g.html) for control and readout through the FMC HPC/LPC. The hardware based network processors ([SiTCP](https://github.com/BeeBeansTechnologies/sitcpy)) are employed for data transmission via GbE. 
+!(https://www.xilinx.com/content/dam/xilinx/imgs/kits/whats-inside/XC7K325T-2FFG900C.jpg)
 * The HDMI_FMC is a FMC expansion board designed by IHEP to connect multiple test board with HDMI cables
 * The TAO_WIRE_BONDING_TEST is a test board designed by IHEP to provide an SiPM evaluation kit for the KLauS bare die via wire-bonding. 
 
