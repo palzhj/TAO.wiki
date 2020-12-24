@@ -86,7 +86,7 @@ Acceptance test procedure:
 </table>
 
 2. Wire-bonding of KLauS bare die 
-* Conductive Adhesive between die and PCB, Heat curing at 120 degree for 1 hour
+* Conductive adhesive between die and PCB, Heat curing at 120 degree for 1 hour
 * 25um golden wire ball soldering
 * Low temperature glue for protection
 
