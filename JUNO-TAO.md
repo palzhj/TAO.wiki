@@ -38,8 +38,8 @@ Acceptance test procedure:
 <tr align="center" valign="center"> 
 <th>Board ID</th> <th>VADJ(C11)</th> <th>3V3(C10)</th> <th>12V0(C19)</th> <th>5V0_A(C43)</th> <th>5V0_B(C39)</th>
 </tr>
-<tr> <td>01</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
-<tr> <td>02</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
+<tr> <td>2011210001</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
+<tr> <td>2011210002</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
 </table>
 
 * Use TI [USB-TO-GPIO](https://www.ti.com/tool/USB-TO-GPIO) connect J1, power on KC705, run TI [FUSION_DIGITAL_POWER_DESIGNER](https://www.ti.com/tool/FUSION_DIGITAL_POWER_DESIGNER) to download the config file.
@@ -82,7 +82,7 @@ Acceptance test procedure:
 <tr> <td>2012150005</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
 <tr> <td>2012150006</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
 <tr> <td>2012150007</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
-<tr> <td>2012150008</td> <td>1.79</td> <td>3.30</td> <td>1.79</td> <td>3.29</td> <td>1.19</td> <td>1.79</td> </tr>
+<tr> <td>2012150008</td> <td>1.79V</td> <td>3.30V</td> <td>1.79V</td> <td>3.29V</td> <td>1.19V</td> <td>1.79V</td> </tr>
 </table>
 
 2. Wire-bonding of KLauS bare die 
