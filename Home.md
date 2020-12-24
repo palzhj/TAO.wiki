@@ -22,9 +22,6 @@ Acceptance test procedure:
 * After receive the PCB assembled with the main components, We perform the visual inspection for the soldering point.
 * Use multimeter to check the power network internal resistance, in case there's a short circuit.
 
-| Board ID | 1V8A(C14) | 3V3A(C16) | 1V8D(C18) | 3V3D(C20) |
-|          |           |           |           |           |
-
 <table border="solid" cellspacing="0" cellpadding="10" frame="solid" rules="solid" >
 <thead>
 <tr align="center" valign="center" bgcolor="pink">
@@ -51,7 +48,6 @@ Acceptance test procedure:
 <td>-</td>
 <td>-</td>
 </tr>
-</tfoot>
 </table>
 
 
