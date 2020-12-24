@@ -82,7 +82,7 @@ Acceptance test procedure:
 <tr> <td>2012150005</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
 <tr> <td>2012150006</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
 <tr> <td>2012150007</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
-<tr> <td>2012150008</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
+<tr> <td>2012150008</td> <td>1.79</td> <td>3.30</td> <td>1.79</td> <td>3.29</td> <td>1.19</td> <td>1.79</td> </tr>
 </table>
 
 2. Wire-bonding of KLauS bare die 
