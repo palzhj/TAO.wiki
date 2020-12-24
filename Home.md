@@ -35,6 +35,7 @@ Acceptance test procedure:
 <tr>
 <td>02</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td>
 </tr>
+</tbody>
 </table>
 
 * Power on, Use multimeter to check the voltage of each power network.
@@ -52,6 +53,7 @@ Acceptance test procedure:
 <tr>
 <td>02</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td>
 </tr>
+</tbody>
 </table>
 
 2. Wire-bonding of KLauS bare die 
