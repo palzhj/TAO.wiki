@@ -15,6 +15,9 @@ JUMPER
 ### HDMI_FMC 
 PMBUS
 
+|1|1|1|
+|1|1|1|
+
 ### TAO_WIRE_BONDING_TEST
 
 Acceptance test procedure:
