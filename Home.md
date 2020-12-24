@@ -25,36 +25,34 @@ Acceptance test procedure:
 <table border="solid" cellspacing="0" cellpadding="10" frame="solid" rules="solid" >
 <thead>
 <tr align="center" valign="center" bgcolor="pink">
-<th>Board ID</th>
-<th>1V8A(C14)</th>
-<th>3V3A(C16)</th>
-<th>1V8D(C18)</th>
-<th>3V3D(C20)</th>
+<th>Board ID</th> <th>1V8A(C14)</th> <th>3V3A(C16)</th> <th>1V8D(C18)</th> <th>3V3D(C20)</th>
 </tr>
 </thead>
 <tbody align="center" valign="center">
 <tr>
-<td>01</td>
-<td>-</td>
-<td>-</td>
-<td>-</td>
-<td>-</td>
+<td>01</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td>
 </tr>
 <tr>
-<tr>
-<td>01</td>
-<td>-</td>
-<td>-</td>
-<td>-</td>
-<td>-</td>
+<td>02</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td>
 </tr>
 </table>
 
-
 * Power on, Use multimeter to check the voltage of each power network.
 
-| Board ID | 1V8A(C14) | 3V3A(C16) | 1V8D(C18) | 3V3D(C20) | REF1V2(C60) | REF1V8(C58) |
-|          |           |           |           |           |             |             |
+<table border="solid" cellspacing="0" cellpadding="10" frame="solid" rules="solid" >
+<thead>
+<tr align="center" valign="center" bgcolor="pink">
+<th>Board ID</th> <th>1V8A(C14)</th> <th>3V3A(C16)</th> <th>1V8D(C18)</th> <th>3V3D(C20)</th> <th>REF1V2(C60)</th> <th>REF1V8(C58)</th>
+</tr>
+</thead>
+<tbody align="center" valign="center">
+<tr>
+<td>01</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td>
+</tr>
+<tr>
+<td>02</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td>
+</tr>
+</table>
 
 2. Wire-bonding of KLauS bare die 
 * Conductive Adhesive between die and PCB, Heat curing at 120 degree for 1 hour
