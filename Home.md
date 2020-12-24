@@ -5,4 +5,30 @@ This is a DAQ project for SiPM readout testing in JUNO TAO.
 The hardware includes:
 * Xilinx Evaluation Kit KC705 for control and readout through the FMC HPC/LPC. The hardware based network processors ([SiTCP](https://github.com/BeeBeansTechnologies/sitcpy)) are employed for data transmission via GbE. 
 * The HDMI_FMC is a FMC expansion board designed by IHEP to connect multiple test board with HDMI cables
-* The TAO_WIRE_BONDING_TEST is a test board designed by IHEP to provide an SiPM evaluation kit for the KLauS chip via wire-bonding. 
+* The TAO_WIRE_BONDING_TEST is a test board designed by IHEP to provide an SiPM evaluation kit for the KLauS bare die via wire-bonding. 
+
+## Hardware acceptance test
+
+### TAO_WIRE_BONDING_TEST
+Acceptance test procedure:
+1. PCB production and main components SMT
+* After receive the PCB assembled with the main components, We perform the visual inspection for the soldering point.
+* Use multimeter to check the power network internal resistance, in case there's a short circuit.
+| Board ID | 1V8A(C14) | 3V3A(C16) | 1V8D(C18) | 3V3D(C20) |
+|          |           |           |           |           |
+
+* Power on, Use multimeter to check the voltage of each power network.
+| Board ID | 1V8A(C14) | 3V3A(C16) | 1V8D(C18) | 3V3D(C20) | REF1V2(C60) | REF1V8(C58) |
+|          |           |           |           |           |             |             |
+
+2. Wire-bonding of KLauS bare die 
+* Conductive Adhesive between die and PCB, Heat curing at 120 degree for 1 hour
+* 25um golden wire ball soldering
+* Low temperature glue for protection
+
+3. Final Exam
+Power on, Use multimeter to re-check the voltage of each power network.
+
+# Firmware/Verilog
+
+# Software/Scripts
