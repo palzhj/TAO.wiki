@@ -9,7 +9,14 @@ The hardware includes:
 
 ## Hardware acceptance test
 
+### KC705
+JUMPER
+
+### HDMI_FMC 
+PMBUS
+
 ### TAO_WIRE_BONDING_TEST
+
 Acceptance test procedure:
 1. PCB production and main components SMT
 * After receive the PCB assembled with the main components, We perform the visual inspection for the soldering point.
