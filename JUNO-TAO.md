@@ -31,8 +31,16 @@ Acceptance test procedure:
 <tr align="center" valign="center"> 
 <th>Board ID</th> <th>1V8A(C14)</th> <th>3V3A(C16)</th> <th>1V8D(C18)</th> <th>3V3D(C20)</th>
 </tr>
-<tr> <td>01</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
-<tr> <td>02</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
+<tr> <td>2011210001</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
+<tr> <td>2011210002</td> <td> >1M Ohm </td> <td> >0.6M Ohm </td> <td> >3.25K Ohm </td> <td> >5.17K Ohm </td> </tr>
+<tr> <td>2012150001</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
+<tr> <td>2012150002</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
+<tr> <td>2012150003</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
+<tr> <td>2012150004</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
+<tr> <td>2012150005</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
+<tr> <td>2012150006</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
+<tr> <td>2012150007</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
+<tr> <td>2012150008</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td> </tr>
 </table>
 
 * Power on, Use multimeter to check the voltage of each power network.
