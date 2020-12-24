@@ -10,7 +10,7 @@ The hardware includes:
 * The HDMI_FMC is a FMC expansion board designed by IHEP to connect multiple test board with HDMI cables
 * The TAO_WIRE_BONDING_TEST is a test board designed by IHEP to provide an SiPM evaluation kit for the KLauS bare die via wire-bonding. 
 
-<img src="https://github.com/palzhj/TAO/blob/master/photo/TAO_WIRE_BONDING_TEST_mark.jpg" width="400" class="center"/>
+<img src="https://github.com/palzhj/TAO/blob/master/photo/TAO_WIRE_BONDING_TEST_mark.jpg" width="500" class="center"/>
 
 ## Hardware acceptance test
 
