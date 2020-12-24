@@ -23,19 +23,15 @@ Acceptance test procedure:
 * Use multimeter to check the power network internal resistance, in case there's a short circuit.
 
 <table border="solid" cellspacing="0" cellpadding="10" frame="solid" rules="solid" >
-<thead>
 <tr align="center" valign="center" bgcolor="pink">
 <th>Board ID</th> <th>1V8A(C14)</th> <th>3V3A(C16)</th> <th>1V8D(C18)</th> <th>3V3D(C20)</th>
 </tr>
-</thead>
-<tbody align="center" valign="center">
 <tr>
 <td>01</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td>
 </tr>
 <tr>
 <td>02</td> <td>-</td> <td>-</td> <td>-</td> <td>-</td>
 </tr>
-</tbody>
 </table>
 
 * Power on, Use multimeter to check the voltage of each power network.
