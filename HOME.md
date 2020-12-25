@@ -35,7 +35,7 @@ Acceptance test procedure:
 <tr> <td>02</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
 </table>
 
-* Connect to KC705 FMC HPC, power on, use multimeter to check the voltage of each power network.
+* Connect to KC705 FMC LPC, power on, use multimeter to check the voltage of each power network.
 
 <table border="solid" cellspacing="0" cellpadding="10" frame="solid" rules="solid">
 <tr align="center" valign="center"> 
