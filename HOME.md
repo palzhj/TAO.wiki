@@ -45,7 +45,7 @@ Acceptance test procedure:
 <tr> <td>2011210002</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> </tr>
 </table>
 
-* Use TI [USB-TO-GPIO](https://www.ti.com/tool/USB-TO-GPIO) connect J1, power on KC705, run TI [FUSION_DIGITAL_POWER_DESIGNER](https://www.ti.com/tool/FUSION_DIGITAL_POWER_DESIGNER) to download the [config file](https://github.com/palzhj/TAO/blob/master/power/HDMI_FMC.tifsp).
+* Use TI [USB-TO-GPIO](https://www.ti.com/tool/USB-TO-GPIO) connect J1, power on KC705, run TI [FUSION_DIGITAL_POWER_DESIGNER](https://www.ti.com/tool/FUSION_DIGITAL_POWER_DESIGNER) to download the [config file](https://github.com/palzhj/TAO/blob/master/power/HDMI_FMC.tifsp). The LED near HDMI connector shows the status of the output power line.
 
 ### TAO_WIRE_BONDING_TEST
 
