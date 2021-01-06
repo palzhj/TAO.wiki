@@ -114,4 +114,9 @@ Power on, Use multimeter to re-check the voltage of each power network.
 
 # Firmware/Verilog
 
+Todo
+
 # Software/Scripts
+
+Todo
+
