@@ -102,7 +102,7 @@ Power on, Use multimeter to re-check the voltage of each power network.
 </tr>
 <tr> <td>2011210001</td> <td>OK</td> </tr>
 <tr> <td>2011210002</td> <td>OK</td> </tr>
-<tr> <td>2012150001</td> <td>3V3A short</td> </tr>
+<tr> <td>2012150001</td> <td>OK</td> </tr>
 <tr> <td>2012150002</td> <td>OK</td> </tr>
 <tr> <td>2012150003</td> <td>OK</td> </tr>
 <tr> <td>2012150004</td> <td>-</td> </tr>
