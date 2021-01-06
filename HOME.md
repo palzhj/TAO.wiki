@@ -96,6 +96,22 @@ Acceptance test procedure:
 3. Final Exam
 Power on, Use multimeter to re-check the voltage of each power network.
 
+<table border="solid" cellspacing="0" cellpadding="10" frame="solid" rules="solid">
+<tr align="center" valign="center"> 
+<th>Board ID</th> <th>KLauS</th> 
+</tr>
+<tr> <td>2011210001</td> <td>OK</td> </tr>
+<tr> <td>2011210002</td> <td>OK</td> </tr>
+<tr> <td>2012150001</td> <td>OK</td> </tr>
+<tr> <td>2012150002</td> <td>OK</td> </tr>
+<tr> <td>2012150003</td> <td>OK</td> </tr>
+<tr> <td>2012150004</td> <td>-</td> </tr>
+<tr> <td>2012150005</td> <td>-</td> </tr>
+<tr> <td>2012150006</td> <td>-</td> </tr>
+<tr> <td>2012150007</td> <td>-</td> </tr>
+<tr> <td>2012150008</td> <td>-</td> </tr>
+</table>
+
 # Firmware/Verilog
 
 # Software/Scripts
