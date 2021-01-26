@@ -79,7 +79,7 @@ Acceptance test procedure:
 <tr> <td>2011210001</td> <td>1.80V</td> <td>3.31V</td> <td>1.81V</td> <td>3.31V</td> <td>1.20V</td> <td>1.80V</td> <td>Yes</td> </tr>
 <tr> <td>2011210002</td> <td>1.79V</td> <td>3.31V</td> <td>1.81V</td> <td>3.31V</td> <td>1.20V</td> <td>1.80V</td> <td>Yes</td> </tr>
 <tr> <td>2012150001</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>Yes</td> </tr>
-<tr> <td>2012150002</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>No</td> </tr>
+<tr> <td>2012150002</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>Yes</td> </tr>
 <tr> <td>2012150003</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>Yes</td> </tr>
 <tr> <td>2012150004</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>Yes</td> </tr>
 <tr> <td>2012150005</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>OK</td> <td>Yes</td> </tr>
