@@ -122,6 +122,22 @@ Power on, Use multimeter to re-check the voltage of each power network.
 </tr>
 <tr> <td>0x00-03 </td> <td>R</td> <td>Synthesis date: YY MM DD NN (binary-coded decimal expression) Y=Last two figures of A.D., M=Month, D=Date, N=Number of synthesis on the same date. </td> <td>-</td> </tr>
 <tr> <td>0x04</td> <td>R</td> <td>Firmware Version </td> <td>-</td> </tr>
+<tr> <td>0x05</td> <td>R</td> <td>DIPSW Status: On:0; OFF:1 </td> <td>-</td> </tr>
+<tr> <td>0x06~0x1F</td> <td>W/R</td> <td>NULL</td> <td></td> </tr>
+<tr> <td>0x20~0x27</td> <td>R</td> <td>LVDS linked</td> <td>-</td> </tr>
+<tr> <td>0x28~0x2F</td> <td>R</td> <td>LVDS FIFO Full</td> <td>-</td> </tr>
+<tr> <td>0x30~0x33</td> <td>R</td> <td>number of bytes in TCP FIFO</td> <td>-</td> </tr>
+<tr> <td>0x34~0x4F</td> <td>W/R</td> <td>NULL</td> <td></td> </tr>
+<tr> <td>0x50</td> <td>W/R</td> <td>Channel select</td> <td></td> </tr>
+<tr> <td>0x60~0x61</td> <td>R</td> <td>LVDS channel error counter</td> <td></td> </tr>
+<tr> <td>0x62~0x7F</td> <td>W/R</td> <td>NULL</td> <td></td> </tr>
+<tr> <td>0x100~0x1FF</td> <td>W/R</td> <td>FPGA XADC</td> <td></td> </tr>
+<tr> <td>0x200~0x2FF</td> <td>W/R</td> <td>I2C LPC_PORTA</td> <td></td> </tr>
+<tr> <td>0x300~0x3FF</td> <td>W/R</td> <td>I2C LPC_PORTB</td> <td></td> </tr>
+<tr> <td>0x400~0x4FF</td> <td>W/R</td> <td>I2C LPC_PMBUS</td> <td></td> </tr>
+<tr> <td>0x500~0x5FF</td> <td>W/R</td> <td>I2C HPC_PORTA</td> <td></td> </tr>
+<tr> <td>0x600~0x6FF</td> <td>W/R</td> <td>I2C HPC_PORTA</td> <td></td> </tr>
+<tr> <td>0x700~0x7FF</td> <td>W/R</td> <td>I2C HPC_PMBUS</td> <td></td> </tr>
 <tr> <td></td> <td></td> <td></td> <td></td> </tr>
 </table>
 
