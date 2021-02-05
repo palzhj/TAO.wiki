@@ -148,11 +148,10 @@ Power on, Use multimeter to re-check the voltage of each power network.
 
 Run python3 gui_config.py
 
-## LDVS Data Format 
+## LVDS Data Format 
 
-<table>
-<tbody>
-<tr>
+<table border="solid" cellspacing="0" cellpadding="10" frame="solid" rules="solid">
+<tr align="center" valign="center"> 
 <td>47</td>
 <td>46</td>
 <td>45</td>
@@ -202,28 +201,27 @@ Run python3 gui_config.py
 <td>1</td>
 <td>0</td>
 </tr>
-<tr>
-<td colspan="8" height="19">0x3F</td>
+<tr align="center" valign="center"> 
+<td colspan="8">0x3F</td>
 <td colspan="8">Chip ID</td>
 <td colspan="16">Frame ID</td>
 <td colspan="16">Event Number</td>
 </tr>
-<tr>
-<td colspan="48" height="19">Event</td>
+<tr align="center" valign="center"> 
+<td colspan="48">Event</td>
 </tr>
-<tr>
-<td colspan="48" height="19">......</td>
+<tr align="center" valign="center"> 
+<td colspan="48">......</td>
 </tr>
-<tr>
-<td colspan="48" height="19">Event</td>
+<tr align="center" valign="center"> 
+<td colspan="48">Event</td>
 </tr>
-<tr>
-<td colspan="8" height="19">0x3F</td>
+<tr align="center" valign="center"> 
+<td colspan="8">0x3F</td>
 <td colspan="16">CRC</td>
 <td>frame full</td>
 <td>data full</td>
 <td colspan="6">0x3F</td>
 <td colspan="16">0xFFFF</td>
 </tr>
-</tbody>
 </table>
