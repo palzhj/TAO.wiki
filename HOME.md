@@ -146,5 +146,5 @@ Power on, Use multimeter to re-check the voltage of each power network.
 
 # Software/Scripts
 
-Todo
+Run python3 gui_config.py
 
