@@ -114,7 +114,16 @@ Power on, Use multimeter to re-check the voltage of each power network.
 
 # Firmware/Verilog
 
-Todo
+## Register description
+
+<table border="solid" cellspacing="0" cellpadding="10" frame="solid" rules="solid">
+<tr align="center" valign="center"> 
+<th>Address</th> <th>R/W</th> <th>Description</th> <th>Default value</th>
+</tr>
+<tr> <td>0x00-03 </td> <td>R</td> <td>Synthesis date: YY MM DD NN (binary-coded decimal expression) Y=Last two figures of A.D., M=Month, D=Date, N=Number of synthesis on the same date. </td> <td>-</td> </tr>
+<tr> <td>0x04</td> <td>R</td> <td>Firmware Version </td> <td>-</td> </tr>
+<tr> <td></td> <td></td> <td></td> <td></td> </tr>
+</table>
 
 # Software/Scripts
 
