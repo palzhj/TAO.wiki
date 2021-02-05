@@ -114,6 +114,8 @@ Power on, Use multimeter to re-check the voltage of each power network.
 
 # Firmware/Verilog
 
+<img src="https://github.com/palzhj/TAO/blob/master/photo/firmware.png" width="400" class="center"/>
+
 ## Register description
 
 <table border="solid" cellspacing="0" cellpadding="10" frame="solid" rules="solid">
