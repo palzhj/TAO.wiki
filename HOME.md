@@ -130,7 +130,7 @@ Power on, Use multimeter to re-check the voltage of each power network.
 <tr> <td>0x18~0x1F</td> <td>W/R</td> <td>Power Enable</td> <td>0x0</td> </tr>
 <tr> <td>0x20~0x27</td> <td>R</td> <td>LVDS linked</td> <td>-</td> </tr>
 <tr> <td>0x28~0x2F</td> <td>R</td> <td>LVDS FIFO Full</td> <td>-</td> </tr>
-<tr> <td>0x30~0x33</td> <td>R</td> <td>Number of bytes in TCP FIFO</td> <td>-</td> </tr>
+<tr> <td>0x30~0x33</td> <td>R</td> <td>TCP FIFO pointer</td> <td>-</td> </tr>
 <tr> <td>0x34~0x47</td> <td>W/R</td> <td>NULL</td> <td>0x0</td> </tr>
 <tr> <td>0x48~0x4F</td> <td>W/R</td> <td>Chip interface Reset</td> <td>0x0</td> </tr>
 <tr> <td>0x50</td> <td>W/R</td> <td>Channel select</td> <td>0x0</td> </tr>
